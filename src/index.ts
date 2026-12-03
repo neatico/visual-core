@@ -49,3 +49,4 @@ export {COMPOSITION_ICONS, COMPOSITION_ICON_GUIDANCE} from './compositionIcons.j
 export * from "./campaignEditions.js";
 
 export * from './presentationExhibits.js';
+export * from './chartDrawing.js';
